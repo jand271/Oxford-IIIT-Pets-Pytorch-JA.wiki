@@ -10,5 +10,11 @@ With the classification inaccuracy ranging from 20% to 99% using our adversarial
 our experiment reveal a trade-off between magnitude of change applied to samples and attack effectiveness when generating adversarial samples.
 We also create adversarial examples whose deviations from the original images that are either quasi-imperceptible or imperceptible to human eyes.
 
+
+## Results (non-exhaustive list. Please browse through the repository).
+
+### Untargeted adversarial generator
+Please click [here](https://github.com/jand271/Oxford-IIIT-Pets-Pytorch-JA/blob/master/results/untargeted_adversarial_model/README.md).
+
 ## How to use our reproducible code
-We will add more info here.
+Please read through the instructions in each file.
