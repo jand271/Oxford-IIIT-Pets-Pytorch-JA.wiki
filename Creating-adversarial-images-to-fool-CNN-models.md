@@ -16,5 +16,14 @@ We also create adversarial examples whose deviations from the original images th
 ### Untargeted adversarial generator
 Please click [here](https://github.com/jand271/Oxford-IIIT-Pets-Pytorch-JA/blob/master/results/untargeted_adversarial_model/README.md).
 
+### Targeted attack with adversarial generator (maximize validation-set inaccuracy for the pretrained ResNet50 model / sum of squares of pixel values in the adversarial noise).
+Please click [here](https://github.com/jand271/Oxford-IIIT-Pets-Pytorch-JA/commit/ff5015c3cea49507f099d5772201252690fa67bc).
+
+### Other results/logs
+https://github.com/jand271/Oxford-IIIT-Pets-Pytorch-JA/tree/master/results
+
+### FGSM & I-FGSM code
+https://github.com/chc012/cs231n-project-sp23/blob/main/RESNET/FGSM/
+
 ## How to use our reproducible code
 Please read through the instructions in each file.
